@@ -64,7 +64,23 @@ Y= A⊕B
 
 **PROGRAM**
 
-Program for logic gates and verify its truth table in quartus using Verilog programming
+```Program for logic gates and verify its truth table in quartus using Verilog programming```
+```
+module GATES_TT(
+    input A, B,
+    output Y_AND, Y_OR, Y_NOT, Y_NAND, Y_NOR, Y_XOR, Y_XNOR
+);
+
+    assign Y_AND  = A & B;
+    assign Y_OR   = A | B;
+    assign Y_NOT  = ~A;
+    assign Y_NAND = ~(A & B);
+    assign Y_NOR  = ~(A | B);
+    assign Y_XOR  = A ^ B;
+    assign Y_XNOR = ~(A ^ B);
+
+endmodule
+```
 
  Developed by: RegisterNumber: 
  
