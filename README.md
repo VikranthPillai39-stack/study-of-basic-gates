@@ -82,7 +82,7 @@ module GATES_TT(
 endmodule
 ```
 
- Developed by: RegisterNumber: 
+ Developed by: RegisterNumber: 26002627
  
 **Logic symbol & Truthtable**
 
@@ -91,5 +91,6 @@ endmodule
 **RTL**
 
 **Result:**
+Thus, the Verilog HDL program for all basic logic gates (AND, OR, NOT, NAND, NOR, Ex-OR, and Ex-NOR) was written, simulated, and synthesized in Quartus Prime, and their truth tables and RTL schematics were successfully verified.
 
 
